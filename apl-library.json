@@ -1,20 +1,20 @@
 {
-  "name": "pdb2pqr",
-  "package": "pdb2pqr",
-  "version": "1.0.0",
-  "title": "مكتبة pdb2pqr للغة APL",
-  "description": "مكتبة pdb2pqr للغة APL. كلمات عربية للغة APL تلف حزمة pdb2pqr.",
-  "entry": "pdb2pqr_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pdb2pqr"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pdb2pqr"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pdb2pqr"
+ "name": "pdb2pqr",
+ "package": "pdb2pqr",
+ "version": "1.0.0",
+ "title": "مكتبة pdb2pqr للغة APL",
+ "description": "تهيئة بنى البروتينات للحسابات الكيميائية بأسماء عربية: الأحماض الأمينية والشحنات.",
+ "entry": "pdb2pqr_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pdb2pqr"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pdb2pqr"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pdb2pqr"
 }
