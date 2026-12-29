@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة pdb2pqr للغة APL
 
 مكتبة pdb2pqr للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pdb2pqr`.
